@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.buttons {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  margin: auto;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* YES button */
+#yesBtn {
+  background-color: #28a745;
+  color: white;
+  font-size: 1.5rem;
+  padding: 18px 40px;
+}
+
+/* NO button */
+#noBtn {
+  position: absolute;
+  background-color: #dc3545;
+  color: white;
+  font-size: 1rem;
+  padding: 10px 20px;
+}
